@@ -4,12 +4,12 @@ cask "armari" do
   version "0.1.0"
 
   on_arm do
-    sha256 "5ff3411e5fd3b6eb368d0a2df2c6198554129d5dcb6063fb844bd086b74ec109"
+    sha256 "033479bb64361e25761260b53ce14bc12e5d2e62c2a3fee64b7043360c538704"
     url "https://github.com/signalridge/armari/releases/download/v#{version}/armari_#{version}_darwin_arm64.zip",
         verified: "github.com/signalridge/armari/"
   end
   on_intel do
-    sha256 "36f17f9b5095dc6ee47b46da15d2e4142f1af330b81b6108edf386031ba74265"
+    sha256 "13a1c69d26561d09668ec69957769dd67cbf683eddb40f766aa88cbd90c36a6c"
     url "https://github.com/signalridge/armari/releases/download/v#{version}/armari_#{version}_darwin_amd64.zip",
         verified: "github.com/signalridge/armari/"
   end
