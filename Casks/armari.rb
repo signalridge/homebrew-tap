@@ -1,15 +1,15 @@
 # Rendered by scripts/release/gen-cask.sh from packaging/homebrew/armari.rb.tmpl
 # in signalridge/armari on each release. Do not edit by hand.
 cask "armari" do
-  version "0.1.2"
+  version "0.1.3"
 
   on_arm do
-    sha256 "3fe2b7a5adc8308d936035229ada2ca1f2c63ed8593f3cd9ce88cc3c229fce06"
+    sha256 "c99451b31346c4d5a8524626b036fcc4772aed2d50c5c5f850756117a8b49b1a"
     url "https://github.com/signalridge/armari/releases/download/v#{version}/armari_#{version}_darwin_arm64.zip",
         verified: "github.com/signalridge/armari/"
   end
   on_intel do
-    sha256 "d191a8b07d5b203bd4e9fc0db51c38f0d08b57758f22611e2291afe77c807acb"
+    sha256 "30e76eb196dc05e7117d7ebb1e8fe2a220ac8d62c3b297cf83955e2e06bdbedf"
     url "https://github.com/signalridge/armari/releases/download/v#{version}/armari_#{version}_darwin_amd64.zip",
         verified: "github.com/signalridge/armari/"
   end
