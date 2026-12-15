@@ -5,28 +5,28 @@
 class Mare < Formula
   desc "Hyperextensible agent harness (Rust core, Lua plugins)"
   homepage "https://github.com/signalridge/mare"
-  version "1.1.1"
+  version "1.1.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/signalridge/mare/releases/download/v1.1.1/mare-v1.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "8fb10d54a77e6b987ff927dc9b3e653263fccf4dd76b32f80fa35815bb450253"
+      url "https://github.com/signalridge/mare/releases/download/v1.1.2/mare-v1.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "18e74868ecbdaf66688eed324a1bb258d33390a60bc2692bb7a37c7f5b1ad9d5"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/signalridge/mare/releases/download/v1.1.1/mare-v1.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "89d1d4495802b18d4258c20d380128cea2c51b8d670e9cf6705d7301dd0129a3"
+      url "https://github.com/signalridge/mare/releases/download/v1.1.2/mare-v1.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "3d9aba59068f720cddfde48ef0ae1903e4d4326393eaf3ffc2e9733f84153996"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/signalridge/mare/releases/download/v1.1.1/mare-v1.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a08d3d3e93ea411cd38c4fafbccc8be7d03eba3fac912cce8e7ec5216d050a23"
+      url "https://github.com/signalridge/mare/releases/download/v1.1.2/mare-v1.1.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "13517bc96659532aec83e17444b2d7bf29f394c2c16e5beb4e9785de71645788"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/signalridge/mare/releases/download/v1.1.1/mare-v1.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "224ae09cb629ab74e9e597ff4c90c8fb54f0d91a731f5b50578840c2b6dc57a9"
+      url "https://github.com/signalridge/mare/releases/download/v1.1.2/mare-v1.1.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "590e3f2e95edb5cde7bd9adc0cc1a1022d35a35bd20942e022d95748ae406710"
     end
   end
 
