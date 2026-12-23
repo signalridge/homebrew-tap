@@ -1,15 +1,15 @@
 # Rendered by scripts/release/gen-cask.sh from packaging/homebrew/armari.rb.tmpl
 # in signalridge/armari on each release. Do not edit by hand.
 cask "armari" do
-  version "0.1.5"
+  version "0.4.0"
 
   on_arm do
-    sha256 "4a0e2770befe813c2a720e12edcfe08a4b581101c6b82ce24b1716c490c2de86"
+    sha256 "708a2149bba2118164d3dfe71bf2cfebecb488238de1ec0b3fb95163bf6e71e2"
     url "https://github.com/signalridge/armari/releases/download/v#{version}/armari_#{version}_darwin_arm64.zip",
         verified: "github.com/signalridge/armari/"
   end
   on_intel do
-    sha256 "058003696d02767ff34e51084546d18da83c40fc1edbe59d7872dcfbde4ff76e"
+    sha256 "d44c5ebbeb12fe8c57fd8ddb1c899e1aca995f9784c33b14c580d3f9fe2e2ba0"
     url "https://github.com/signalridge/armari/releases/download/v#{version}/armari_#{version}_darwin_amd64.zip",
         verified: "github.com/signalridge/armari/"
   end
@@ -22,7 +22,7 @@ cask "armari" do
     skip "Auto-generated on release."
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: ">= :ventura"
 
   app "armari.app"
   # The desktop app and the CLI are the same binary.
